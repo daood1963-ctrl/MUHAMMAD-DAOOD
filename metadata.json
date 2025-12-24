@@ -1,0 +1,5 @@
+{
+  "name": "Medical MCQs",
+  "description": "An intelligent study companion for medical students that generates high-quality, board-style multiple choice questions using Google Gemini.",
+  "requestFramePermissions": []
+}
